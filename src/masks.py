@@ -12,7 +12,7 @@ def get_mask_card_number(card_number: int | str) -> str:
         raise ValueError("Номер карты должен содержать 16 цифр")
 
     # Маскируем номер карты
-    masked = f"{card_str[:4]} {card_str[4:6]}** ****{card_str[-4:]}"
+    masked = f"{card_str[:4]} {card_str[4:6]}** **** {card_str[-4:]}"
     return masked
 
 
